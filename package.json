@@ -1,29 +1,39 @@
 {
   "name": "vsf-web",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Vimaan Suan Foundation website — Project ROAM",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "playwright test"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/JoshSJH/roam-web.git"
+    "url": "git+https://github.com/akashiver/roam-web.git"
   },
   "keywords": [],
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
-    "url": "https://github.com/JoshSJH/roam-web/issues"
+    "url": "https://github.com/akashiver/roam-web/issues"
   },
-  "homepage": "https://github.com/JoshSJH/roam-web#readme",
+  "homepage": "https://github.com/akashiver/roam-web#readme",
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
   },
   "dependencies": {
+    "lucide-react": "^1.98.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.5"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24 <25"
   }
 }
