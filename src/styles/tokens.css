@@ -1,0 +1,19 @@
+:root {
+  color-scheme: light;
+  --ivory: #f8f2e9;
+  --paper: #fffaf3;
+  --forest: #193f35;
+  --forest-deep: #14372f;
+  --teal: #007e76;
+  --teal-hover: #006b64;
+  --sage: #c6d5b6;
+  --sand: #edc4a6;
+  --yellow: #f4ca72;
+  --ink: #24392f;
+  --muted: #526157;
+  --line: #d9d6ca;
+  --heading: Arial, "Helvetica Neue", sans-serif;
+  --sans: Arial, "Helvetica Neue", sans-serif;
+  --container: 1200px;
+  --radius: 18px;
+}
