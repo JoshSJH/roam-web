@@ -11,14 +11,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/akashiver/roam-web.git"
+    "url": "git+https://github.com/JoshSJH/roam-web.git"
   },
   "keywords": [],
   "type": "module",
   "bugs": {
-    "url": "https://github.com/akashiver/roam-web/issues"
+    "url": "https://github.com/JoshSJH/roam-web/issues"
   },
-  "homepage": "https://github.com/akashiver/roam-web#readme",
+  "homepage": "https://github.com/JoshSJH/roam-web#readme",
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/react": "^19.3.4",
